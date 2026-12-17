@@ -1,0 +1,19 @@
+Enumerated 16666 witnesses and 12010 distinct quotients through n = 1000000.
+Every least witness in the enumeration agrees with the disjoint classes.
+Classes, prefix tests and radical tests agree for 2 <= k <= 1000.
+107 admit witnesses, including 11 with least witness above 1000000.
+p e A D forbidden density
+2 1 120 15 (7,) 1/35
+2 2 60 15 (7,) 1/70
+3 1 840 35 () 1/105
+3 2 420 35 () 1/210
+5 1 2520 7 (143,) 568/15015
+7 1 360360 143 () 8/5005
+Initial density sum 290/3003. Even quotient density 2/105.
+Weighted partial sum through p = 43 is 55288716450134090227591445802519596603/4603367700909052401702021770100871194300.
+Upper bound on omitted terms 296241629449019/173820659944110957706986413436315346927200 (about 1.7e-27).
+Certified first 24 decimal places by truncation: 0.012010493195930432092618
+Weighted partial sum through p = 53 is 47826240873306325637550370895713365190613504053/3982038047322777709154007442730333591823296439300.
+Upper bound on omitted terms 2714915081264407084961/557282734506191191896376935303411446263433269658740800 (about 4.87e-33).
+Certified first 32 decimal places by truncation: 0.01201049319593043209261886606942
+PASS. All finite checks agree.

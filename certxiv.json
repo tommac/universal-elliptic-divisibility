@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "run": "UniversalChecks.py",
+      "timeout_seconds": 60
+    },
+    {
+      "run": "QuotientChecks.py",
+      "timeout_seconds": 60
+    },
+    {
+      "run": "DistributionChecks.py",
+      "timeout_seconds": 60
+    }
+  ],
+  "lean": [
+    "lean"
+  ]
+}

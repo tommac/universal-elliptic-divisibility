@@ -1,0 +1,8 @@
+Signed inversion through 1000000 nonzero moduli 97 norm sum 371
+y 5 selected primes 1 multipliers 10000 signed sum -6666
+y 7 selected primes 1 multipliers 10000 signed sum -7502
+y 11 selected primes 2 multipliers 10000 signed sum 6250
+y 17 selected primes 3 multipliers 10000 signed sum -6336
+y 31 selected primes 6 multipliers 10000 signed sum 5574
+y 67 selected primes 13 multipliers 10000 signed sum -5054
+PASS. Finite arithmetic identities only.
